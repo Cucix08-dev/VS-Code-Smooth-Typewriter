@@ -1,8 +1,10 @@
 {
   "name": "vs-code-smooth-typewriter",
   "displayName": "Vs Code Smooth TypeWriter",
-  "description": "",
+  "description": "Clean glowing cursor, smooth caret animations, and typewriter center scrolling for VS Code.",
   "version": "0.0.1",
+  "license": "MIT",
+  "publisher": "Cucix08-dev",
   "engines": {
     "vscode": "^1.146.0"
   },
